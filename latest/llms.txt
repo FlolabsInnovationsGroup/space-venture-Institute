@@ -1,0 +1,36 @@
+# Space Ventures Institute
+
+> Space Ventures Institute is a remote-first space sector venture studio and experiential learning institute by FloLabs Innovations Group, where space, AI, robotics, and real projects meet. It is a startup-powered venture studio, an experiential learning institute, and a bridge between space-curious talent and real space economy projects. Remote first, open to the world.
+
+## Pages
+
+- [Home](https://www.spaceventuresinstitute.com/): Overview of the institute, its journey, ecosystem and current projects.
+- [About](https://www.spaceventuresinstitute.com/about): Who we are, how the remote-first model works, and the core activities participants take part in.
+- [Projects](https://www.spaceventuresinstitute.com/projects): The clusters of project activity participants can plug into.
+- [Journey](https://www.spaceventuresinstitute.com/journey): A visual journey through the space team's evolution, from foundational work to future vision.
+- [Internships](https://www.spaceventuresinstitute.com/internships): Open internship positions with FloLabs Innovations Group and how to apply.
+- [Contact](https://www.spaceventuresinstitute.com/contact): Contact form and channels.
+
+## Projects
+
+- FloBrain as a Space Buddy: exploring how FloBrain can support space tourists and future crews.
+- FloBrain Consumer App: a consumer-facing app that curates space news and acts as a personal space guide.
+- MoodChanger for Space Health: adapting MoodChanger for space-related use cases such as stress, mood, and sleep tracking.
+- Space Travel Agency & Marketplace: an online, remote-first agency that curates space tourism experiences.
+- Humanoid & Robotics: developing and exploring robotic platforms with a space angle.
+- Space Media & Events: an online Space Ventures Conference and content at the intersection of space, AI, robotics, health, and travel.
+- Websites & Presence: websites for Space Ventures Institute, the Space Travel Agency, RoboCollective.ai, and related projects.
+- Grants & Funding: researching and applying for grants aligned with space, AI, robotics, health and education.
+
+## Internships
+
+- Remote internships with FloLabs Innovations Group offering flexible schedules, live and recorded sessions, and hands-on experience in AI, robotics and technology projects.
+- Apply from the [Internships page](https://www.spaceventuresinstitute.com/internships).
+
+## Contact
+
+- Email: info@flolabsrd.com
+- Parent organization: [FloLabs Innovations Group](https://www.flolabsinnovations.com/)
+- YouTube: https://www.youtube.com/@flolabsinnovation
+- LinkedIn: https://www.linkedin.com/company/flolabs-innovation/
+- Instagram: https://www.instagram.com/flolabsinnovation/

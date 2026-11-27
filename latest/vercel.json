@@ -7,5 +7,12 @@
     { "source": "/internships", "destination": "/index.html" },
     { "source": "/internships/:path*", "destination": "/index.html" },
     { "source": "/contact", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "space-venture-institute.vercel.app" }],
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
   ]
 }
