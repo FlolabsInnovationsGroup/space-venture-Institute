@@ -1,5 +1,8 @@
 {
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/careers", "destination": "/internships", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/about", "destination": "/index.html" },
     { "source": "/projects", "destination": "/index.html" },
